@@ -39,8 +39,8 @@
     ],
     "averageScore": 89,
     "meanScore": 89,
-    "popularity": 862168,
-    "favourites": 91910,
+    "popularity": 863919,
+    "favourites": 92108,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11061-y5gsT1hoHuHw.png",
     "coverColor": "#f1d65d",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
@@ -120,7 +120,7 @@
     ],
     "rankings": [
       {
-        "rank": 9,
+        "rank": 10,
         "type": "RATED",
         "context": "highest rated all time",
         "year": null
@@ -228,8 +228,8 @@
     ],
     "averageScore": 83,
     "meanScore": 83,
-    "popularity": 138150,
-    "favourites": 4551,
+    "popularity": 138473,
+    "favourites": 4558,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx136-gj0bbCpDNrKG.jpg",
     "coverColor": "#e4ae5d",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/136-uHALFo2vGOGd.jpg",
@@ -249,7 +249,17 @@
       },
       {
         "name": "Ensemble Cast",
-        "rank": 90,
+        "rank": 92,
+        "category": "Cast-Main Cast"
+      },
+      {
+        "name": "Cultivation",
+        "rank": 80,
+        "category": "Theme-Fantasy"
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 80,
         "category": "Cast-Main Cast"
       },
       {
@@ -258,19 +268,9 @@
         "category": "Theme-Fantasy"
       },
       {
-        "name": "Cultivation",
-        "rank": 80,
-        "category": "Theme-Fantasy"
-      },
-      {
         "name": "Urban Fantasy",
         "rank": 79,
         "category": "Setting-Universe"
-      },
-      {
-        "name": "Male Protagonist",
-        "rank": 78,
-        "category": "Cast-Main Cast"
       },
       {
         "name": "Primarily Teen Cast",
@@ -305,7 +305,7 @@
     ],
     "rankings": [
       {
-        "rank": 154,
+        "rank": 156,
         "type": "RATED",
         "context": "highest rated all time",
         "year": null
@@ -367,8 +367,8 @@
     ],
     "averageScore": 88,
     "meanScore": 88,
-    "popularity": 111774,
-    "favourites": 12297,
+    "popularity": 111963,
+    "favourites": 12343,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30026-uCvXMudMzmwI.jpg",
     "coverColor": "#ffbb43",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/30026-JXfraiazLTQe.jpg",
@@ -385,12 +385,12 @@
         "category": "Demographic"
       },
       {
-        "name": "Super Power",
+        "name": "Cultivation",
         "rank": 88,
         "category": "Theme-Fantasy"
       },
       {
-        "name": "Cultivation",
+        "name": "Super Power",
         "rank": 88,
         "category": "Theme-Fantasy"
       },
@@ -556,8 +556,8 @@
     ],
     "averageScore": 72,
     "meanScore": 72,
-    "popularity": 66053,
-    "favourites": 583,
+    "popularity": 66141,
+    "favourites": 582,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13271-jBxQFqHCpb2K.png",
     "coverColor": "#5d93f1",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/13271-JeaNxflV2oOy.jpg",
@@ -595,24 +595,24 @@
         "category": "Cast-Main Cast"
       },
       {
-        "name": "Assassins",
-        "rank": 65,
-        "category": "Theme-Other-Organisations"
-      },
-      {
         "name": "Kuudere",
         "rank": 65,
         "category": "Cast-Traits"
       },
       {
-        "name": "Martial Arts",
-        "rank": 60,
-        "category": "Theme-Action"
+        "name": "Assassins",
+        "rank": 65,
+        "category": "Theme-Other-Organisations"
       },
       {
         "name": "Cultivation",
         "rank": 60,
         "category": "Theme-Fantasy"
+      },
+      {
+        "name": "Martial Arts",
+        "rank": 60,
+        "category": "Theme-Action"
       }
     ],
     "rankings": [
@@ -671,8 +671,8 @@
     ],
     "averageScore": 70,
     "meanScore": 70,
-    "popularity": 53935,
-    "favourites": 418,
+    "popularity": 54010,
+    "favourites": 419,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx19951-kouyrYvcEyGP.jpg",
     "coverColor": "#ffae35",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n19951-UYgobtqBfn0L.jpg",
@@ -690,14 +690,14 @@
     ],
     "tags": [
       {
-        "name": "Male Protagonist",
-        "rank": 96,
-        "category": "Cast-Main Cast"
-      },
-      {
         "name": "Revenge",
         "rank": 96,
         "category": "Theme-Drama"
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 96,
+        "category": "Cast-Main Cast"
       },
       {
         "name": "Primarily Male Cast",
@@ -715,14 +715,14 @@
         "category": "Theme-Fantasy"
       },
       {
-        "name": "Martial Arts",
-        "rank": 79,
-        "category": "Theme-Action"
-      },
-      {
         "name": "Ensemble Cast",
         "rank": 79,
         "category": "Cast-Main Cast"
+      },
+      {
+        "name": "Martial Arts",
+        "rank": 79,
+        "category": "Theme-Action"
       },
       {
         "name": "Kuudere",
@@ -791,8 +791,8 @@
     ],
     "averageScore": 79,
     "meanScore": 79,
-    "popularity": 34823,
-    "favourites": 378,
+    "popularity": 34884,
+    "favourites": 379,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx138-BY6R1y8zuf7s.png",
     "coverColor": "#d6c96b",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/138-RQXeNBg62Nue.jpg",
@@ -816,14 +816,14 @@
         "category": "Theme-Game-Card & Board Game"
       },
       {
-        "name": "Shounen",
-        "rank": 79,
-        "category": "Demographic"
-      },
-      {
         "name": "Male Protagonist",
         "rank": 79,
         "category": "Cast-Main Cast"
+      },
+      {
+        "name": "Shounen",
+        "rank": 79,
+        "category": "Demographic"
       },
       {
         "name": "Cultivation",
@@ -841,14 +841,14 @@
         "category": "Setting-Universe"
       },
       {
-        "name": "Video Games",
-        "rank": 40,
-        "category": "Theme-Game"
-      },
-      {
         "name": "Shapeshifting",
         "rank": 40,
         "category": "Theme-Fantasy"
+      },
+      {
+        "name": "Video Games",
+        "rank": 40,
+        "category": "Theme-Game"
       },
       {
         "name": "Battle Royale",
@@ -858,7 +858,7 @@
     ],
     "rankings": [
       {
-        "rank": 29,
+        "rank": 30,
         "type": "RATED",
         "context": "highest rated all time",
         "year": null
@@ -904,8 +904,8 @@
     ],
     "averageScore": 82,
     "meanScore": 82,
-    "popularity": 31240,
-    "favourites": 542,
+    "popularity": 31300,
+    "favourites": 543,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137-u17pWQRTZfKn.jpg",
     "coverColor": "#e4d635",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137-vQTvNvv37Cyl.jpg",
@@ -1024,8 +1024,8 @@
     ],
     "averageScore": 79,
     "meanScore": 79,
-    "popularity": 28961,
-    "favourites": 290,
+    "popularity": 29011,
+    "favourites": 291,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx139-qiFhjx4o1sKI.png",
     "coverColor": "#d65d1a",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139-3rPUPc2yOJck.jpg",
@@ -1039,9 +1039,9 @@
     ],
     "tags": [
       {
-        "name": "Shounen",
+        "name": "Male Protagonist",
         "rank": 79,
-        "category": "Demographic"
+        "category": "Cast-Main Cast"
       },
       {
         "name": "Super Power",
@@ -1049,9 +1049,9 @@
         "category": "Theme-Fantasy"
       },
       {
-        "name": "Male Protagonist",
+        "name": "Shounen",
         "rank": 79,
-        "category": "Cast-Main Cast"
+        "category": "Demographic"
       },
       {
         "name": "Death Game",
@@ -1132,8 +1132,8 @@
     ],
     "averageScore": 68,
     "meanScore": 69,
-    "popularity": 8372,
-    "favourites": 48,
+    "popularity": 8383,
+    "favourites": 49,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10189-Zzk7UAz3GEtk.png",
     "coverColor": "#e4c935",
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n10189-3wv5sphDdGZk.jpg",
@@ -1157,14 +1157,14 @@
         "category": "Theme-Fantasy"
       },
       {
-        "name": "Male Protagonist",
-        "rank": 40,
-        "category": "Cast-Main Cast"
-      },
-      {
         "name": "Ships",
         "rank": 40,
         "category": "Theme-Other-Vehicle"
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 40,
+        "category": "Cast-Main Cast"
       }
     ],
     "rankings": [],
@@ -1206,7 +1206,7 @@
     ],
     "averageScore": 75,
     "meanScore": 76,
-    "popularity": 8070,
+    "popularity": 8080,
     "favourites": 106,
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx75996-31xQNNFRBnGy.png",
     "coverColor": "#e45028",
@@ -1214,11 +1214,6 @@
     "trailer": null,
     "studios": [],
     "tags": [
-      {
-        "name": "Shounen",
-        "rank": 79,
-        "category": "Demographic"
-      },
       {
         "name": "Primarily Male Cast",
         "rank": 79,
@@ -1228,6 +1223,11 @@
         "name": "Male Protagonist",
         "rank": 79,
         "category": "Cast-Main Cast"
+      },
+      {
+        "name": "Shounen",
+        "rank": 79,
+        "category": "Demographic"
       },
       {
         "name": "Language Barrier",
